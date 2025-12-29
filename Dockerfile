@@ -18,5 +18,5 @@ EXPOSE 8080
 
 # Define the command to run the FastAPI application using Uvicorn
 # The command format is: uvicorn [ASGI_MODULE]:[ASGI_APP_OBJECT] --host 0.0.0.0 --port $PORT
-CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8080"] 
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "7860"] 
 # NOTE: Cloud Run automatically maps the internal port 8080 to the external port
