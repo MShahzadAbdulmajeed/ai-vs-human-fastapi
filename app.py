@@ -23,7 +23,7 @@ app.add_middleware(
 
 # Security
 security = HTTPBearer()
-SECRET_KEY = "mysecretkey"  # In production, use environment variable
+SECRET_KEY = os.environ.get("SECRET_KEY", "changeme-set-SECRET_KEY-env-var")
 
 # Global variables for model and tokenizer
 model = None
